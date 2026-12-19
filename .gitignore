@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.env
+.vscode/
+
+# Never commit real or licensed clinical data
+/data/
+/eval/data/private/
